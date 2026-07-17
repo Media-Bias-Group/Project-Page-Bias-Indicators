@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta name="ga-project-slug" content="LLMExplanations-ProjectPage">
+  <meta name="ga-project-slug" content="BiasIndicators-ProjectPage">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9FQN107WVK"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -28,32 +28,38 @@
   <!-- Edit project metadata here. The small script below fills repeated fields. -->
   <script>
     const PROJECT = {
-      title: "Plausibility Machines: How LLM-Generated Explanations Shape Media Bias Perception",
+      title: "Visual Indicators to Increase the Detection of Linguistic Media Bias",
       siteName: "Media Bias Group",
-      siteUrl: "https://media-bias-group.github.io/LLMExplanations_ProjectPage/",
-      status: "Under Review",
-      venue: "Under Review",
-      year: "2026",
-      datePublished: "2026-03-04",
-      previewImage: "static/images/TeaserImageLLM.png",
-      pdfUrl: "https://media-bias-group.github.io/LLMExplanations_ProjectPage/static/pdfs/paper.pdf",
-      bibtex: `@article{Wessel2026Plausibility,
-  title={Plausibility Machines: How LLM-Generated Explanations Shape Media Bias Perception},
-  author={Martin Wessel and Smi Hinterreiter and Karsten Donnay and Jürgen Pfeffer and Marc Erich Latoschik and Timo Spinde},
-  journal={Under Review},
-  year={2026},
-  url={https://media-bias-group.github.io/LLMExplanations_ProjectPage/}
+      siteUrl: "https://media-bias-group.github.io/Project-Page-Bias-Indicators/",
+      status: "Conditionally Accepted",
+      venue: "IEEE Vis 2026 / IEEE Transactions on Visualization & Computer Graphics",
+      year: "2027",
+      datePublished: "2027-01-01",
+      previewImage: "static/images/grabs.png",
+      pdfUrl: "https://media-bias-group.github.io/LLMExplanations_ProjectPage/static/images/26_SH_VIS26-15.pdf",
+      bibtex: `
+@article{hinterreiterVisualIndicators2026,
+	title = {Visual {Indicators} to {Increase} the {Detection} of {Linguistic} {Media} {Bias}},
+	volume = {33},
+	number = {01},
+	journal = {IEEE Transactions on Visualization {\textbackslash}\& Computer Graphics [Conditionally Accepted]},
+	publisher = {IEEE Computer Society},
+	author = {Hinterreiter, Smi and Bahß, Anna Chelsea and Gah, Ann-Christin and Echizen, Isao and Spinde, Timo and Latoschik, Marc Erich},
+	month = jan,
+	year = {2027},
+}
+
 }`,
       themeColor: "#2563eb",
       keywords: ["media bias", "large language models", "explainability", "media literacy", "perception"],
       tags: ["LLM", "Bias perception"],
       description: [
-        "Explanations changed how people perceive bias.",
-        "LMM explanations influenced peoples' perceptions more.",
-        "Bias ratings were more accurate after explanation.",
-        "Exception: People perceived more bias than there was after they read LLM explanations of articles with no to little bias.",
-        "LLM and prompts extremely important: If prompted to identify bias, LLM will identify bias, no matter how little bias there is."
-      ],
+"The study tested six visual indicators to see which ones help people spot linguistic bias in short news statements.",
+"BiasHighlights and BiasGauge worked best for bias detection.",
+"BiasHighlights also raised perceived bias, while BiasBar lowered it.",
+"Political labels, emotion cues, and trust scores did not help much on their own.",
+"Political fit between the statement and the reader was one of the strongest factors shaping bias judgments.",
+],
       abstract: [
         "The prevalence of bias in news media can undermine democratic processes by reinforcing partisan divides, eroding public trust, and influencing electoral results.",
         "Even though consumers often overlook biases, interventions to help audiences recognize them remain limited.",
@@ -66,22 +72,22 @@
         "We discuss the potential of LLMs in media literacy interventions and their role as “plausibility machines” that tend to produce false positives by overidentifying bias, leading neutral content to be perceived as biased."
       ],
       highlights: [
-        "LLMs like ChatGPT could explain bias to news readers, but are the explanations as effective as expert explanations?",
-        "Study compared how people rate bias of an article before + after reading a text explaining the bias (either written by expert or LLM)",
-        "Explanations changed how people perceive bias",
-        "LMM explanations influenced peoples' perceptions more",
-        "Bias ratings were more accurate after explanation",
-        "Exception: People perceived more bias than there was after they read LLM explanations of articles with no to little bias",
-        "LLM and prompts extremely important: If prompted to identify bias, LLM will identify bias, no matter how little bias there is"
-      ],
+"Study tested six visual indicators for linguistic media bias in a two-phase experiment with 214 participants.",
+"BiasHighlights and BiasGauge improved bias detection the most.",
+"BiasHighlights also increased how biased people thought the statement was.",
+"BiasBar lowered perceived bias, even though it showed the same bias amount as BiasGauge.",
+"Political leaning and political fit between reader and statement strongly shaped bias detection and perception.",
+"Emotion and trust cues were linked to bias judgments, but they did not improve detection much.",
+"Visual cues work best when they show concrete biased words or give an easy frame for interpreting bias."
+],
       authors: [
-        {name: "Martin Wessel", url: "https://www.linkedin.com/in/martinpwessel/", affiliation: "Technical University of Munich, Germany", equalContribution: true},
-        {name: "Smi Hinterreiter", url: "https://www.linkedin.com/in/smi-hinterreiter/", affiliation: "University of Würzburg, Germany", equalContribution: true},
-        {name: "Karsten Donnay", url: "https://www.linkedin.com/in/karsten-donnay/", affiliation: "University of Zurich, Switzerland"},
-        {name: "Jürgen Pfeffer", url: "https://www.linkedin.com/in/jürgen-pfeffer-517423244/", affiliation: "Technical University of Munich, Germany"},
-        {name: "Marc Erich Latoschik", url: "https://hci.uni-wuerzburg.de/people/marc-latoschik/", affiliation: "University of Würzburg, Germany"},
-        {name: "Timo Spinde", url: "https://www.linkedin.com/in/timo-spinde/?locale=de", affiliation: "National Institute of Informatics, Japan"}
-      ]
+        {name: "Smi Hinterreiter", url: "https://www.linkedin.com/in/smi-hinterreiter/", affiliation: "University of Würzburg, Germany"},
+        {name: "Anna Chelsea Bahß", url: "https://www.linkedin.com/in/anna-chelsea-bah%C3%9F-3435a5139/", affiliation: "University of Konstanz, Switzerland"},
+        {name: "Ann-Christin Gah", url: "https://www.linkedin.com/in/ann-christin-gah/", affiliation: "Technical University of Munich, Germany"},
+        {name: "Isao Echizen", url: "", affiliation: "National Institute of Informatics, Japan"},
+        {name: "Timo Spinde", url: "https://www.linkedin.com/in/timo-spinde/?locale=de", affiliation: "National Institute of Informatics, Japan"},
+        {name: "Marc Erich Latoschik", url: "https://hci.uni-wuerzburg.de/people/marc-latoschik/", affiliation: "University of Würzburg, Germany"}
+       
     };
 
     const projectText = (value) => Array.isArray(value) ? value.join(" ") : value;
@@ -327,7 +333,7 @@
     <div class="container">
        <div class="item">
         <!-- TODO: Replace with your research result images -->
-        <img src="static/images/TeaserImageLLM.png" style="width: 65%; margin: 0 auto; display: block;" alt="First research result visualization" loading="lazy"/>
+        <img src="static/images/grabs.png" style="width: 65%; margin: 0 auto; display: block;" alt="First research result visualization" loading="lazy"/>
         <!-- TODO: Replace with description of this result -->
        <!--  <h2 class="subtitle has-text-centered">
           Participant reading an explanation after reading a news article. The explanation is either generated by an LLM or written by a human expert.
@@ -346,26 +352,25 @@
           <div class="column has-text-centered">
             <h1 class="title is-1 publication-title" data-project-title></h1>
             <div class="is-size-5 publication-authors" data-project-authors></div>
-
+<!-- 
                   <div class="is-size-5 publication-authors">
                     <span class="author-block"><span data-project-status></span><br><span data-project-year></span></span>
                     <span class="eql-cntrb" data-equal-contribution-note><small><br><sup>*</sup>Equal Contribution</small></span>
                   </div>
-
+-->
                   <div class="column has-text-centered">
-                    <div class="publication-links">
-                         <!-- TODO: Update with your arXiv paper ID 
+                    <div class="publication-links">  
                       <span class="link-block">
-                        <a href="" target="_blank"
+                        <a href="https://media-bias-research.org/wp-content/uploads/2026/07/26_Hinterreiter_BiasIndicators_VIS26.pdf" target="_blank"
                         class="external-link button is-normal is-rounded is-dark">
                         <span class="icon">
                           <i class="fas fa-file-pdf"></i>
                         </span>
                         <span>Paper</span>
                       </a>
-                    </span>-->
+                    </span>
 
-                    <!-- TODO: Add your supplementary material PDF or remove this section -->
+                    <!-- TODO: Add your supplementary material PDF or remove this section 
                     <span class="link-block">
                       <a href="https://anonymous.4open.science/r/Plausibility_Machines-5819/README.md" target="_blank"
                       class="external-link button is-normal is-rounded is-dark">
@@ -385,7 +390,7 @@
                   <span>OSF PreReg</span>
                 </a>
               </span>
-
+-->
                   <!-- TODO: Replace with your GitHub repository URL 
                   <span class="link-block">
                     <a href="https://github.com/YOUR REPO HERE" target="_blank"
@@ -444,27 +449,42 @@
       <div id="results-carousel" class="carousel results-carousel">
        <div class="item">
         <!-- TODO: Replace with your research result images -->
-        <img src="static/images/example.png" alt="First research result visualization" loading="lazy"/>
+        <img src="static/images/process.png" alt="study process diagramm, sry I will fix this, todo" loading="lazy"/>
         <!-- TODO: Replace with description of this result -->
         <h2 class="subtitle has-text-centered">
-          Example of an explanation shown in the study.
+          Process of the Study.
         </h2>
        </div>
        <div class="item">
         <!-- TODO: Replace with your research result images -->
-        <img src="static/images/process.png" alt="First research result visualization" loading="lazy" style="width: 50%; margin: 0 auto; display: block;"/>
+        <img src="static/images/f1_box.png" alt="todo" loading="lazy" style="width: 50%; margin: 0 auto; display: block;"/>
         <!-- TODO: Replace with description of this result -->
         <h2 class="subtitle has-text-centered">
-          Process of the study.
+          Group Differences in F1 Scores.
         </h2>
   </div>
   <div class="item">
         <!-- TODO: Replace with your research result images -->
-        <img src="static/images/Alignment.png" alt="First research result visualization" loading="lazy"/>
+        <img src="static/images/Task1Gauge.jpg" alt="todo" loading="lazy"/>
         <!-- TODO: Replace with description of this result -->
         <h2 class="subtitle has-text-centered">
-          Bar chart showing participant-expert alignment in bias perception after reading LLM vs. human explanations vs. control. Alignment increases after explanations but is lower after reading LLM explanations on low bias articles.
-        </h2>
+          Example of how the indicator Bias Gauge looked like during the study.
+          </h2>
+  </div>
+        <div class="item">
+        <!-- TODO: Replace with your research result images -->
+        <img src="static/images/Task2.jpg" alt="todo" loading="lazy"/>
+        <!-- TODO: Replace with description of this result -->
+        <h2 class="subtitle has-text-centered">
+          Annotation interface during the testing phase of the study.
+          </h2>
+          <div class="item">
+        <!-- TODO: Replace with your research result images -->
+        <img src="static/images/AveragePerGroupF1.jpeg" alt="todo" loading="lazy"/>
+        <!-- TODO: Replace with description of this result -->
+        <h2 class="subtitle has-text-centered">
+          Average F1 scores of each group per perceived bias amount.
+          </h2>
   </div>
 </div>
 </div>
